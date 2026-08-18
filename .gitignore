@@ -1,0 +1,9 @@
+
+.vscode/
+BraTS-Africa/
+glioma/
+glioma split data/
+model_history/
+__pycache__/
+*.pyc
+output.png
