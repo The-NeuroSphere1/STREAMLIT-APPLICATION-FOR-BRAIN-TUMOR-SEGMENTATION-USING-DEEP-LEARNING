@@ -1,7 +1,7 @@
 streamlit
+tensorflow==2.18.0
 numpy
 nibabel
-tensorflow
 scikit-learn
 matplotlib
 scipy
